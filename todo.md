@@ -1,0 +1,75 @@
+- [x] Make hero video loop seamless with crossfade so transition is unnoticeable
+- [x] Slow down hero video playback for cinematic slow-motion effect
+- [x] Move 4-step process section to right above the About Us section
+- [x] Remove color consultation mention from packages section subtitle
+- [x] Add PPG to the list of paint brands in the About Us section
+- [x] Remove priority scheduling from packages
+- [x] Replace placeholder reviews with real Google reviews from Fine Line Quality Painting's Google Business Profile
+- [x] Make all review cards the same size by truncating long review text
+- [x] Change "5.0 rating — 5 reviews" to "5.0 rating on Google"
+- [x] Change limited availability text to say spring and summer spots are filling fast
+- [x] Remove email button from limited availability section and center the call button
+- [x] Replace all "we'll get back to you within 24 hours" with softer professional wording
+- [x] Update all email addresses from info@finelinepainting.com to clint@finelinequalitypainting.com
+- [x] Set up Resend API for sending emails from clint@finelinequalitypainting.com
+- [x] Create backend procedure to send confirmation emails to customers
+- [x] Create backend procedure to send customer request notifications to clint@finelinequalitypainting.com
+- [x] Update contact form to trigger confirmation email on submission
+- [x] Test email system end-to-end
+- [x] Create tRPC file upload procedure using S3 storage
+- [x] Update ContactForm to use tRPC file upload instead of fetch
+- [x] Test file uploads with contact form submissions
+- [x] Fix SEO: Update page title to 30-60 characters with keywords
+- [x] Fix SEO: Add meta description (50-160 characters)
+- [x] Fix SEO: Incorporate keywords throughout page content
+- [x] Link Facebook logo in footer to Facebook page
+- [x] Install framer-motion and @paper-design/shaders-react dependencies
+- [x] Create expandable hero CTA button component with transition animation
+- [x] Integrate expandable CTA into hero section
+- [x] Customize modal content for painting services
+- [x] Test expandable CTA transition and modal functionality
+- [x] Fix expandable CTA scroll glitches and simplify component
+- [x] Make expandable CTA a full-screen modal matching contact form styling
+- [x] Match expandable CTA colors to business brand colors
+- [x] Integrate expandable CTA form with email system (Resend API)
+- [x] Test expandable CTA functionality end-to-end
+- [x] Make hero CTA modal full-width with no internal scrolling
+- [x] Add rounded corners to hero CTA modal
+- [x] Improve hero CTA modal layout and visual appearance
+- [x] Add click-outside-to-close functionality to hero CTA modal
+- [x] Make hero CTA modal truly full-width (remove padding/margins)
+- [x] Improve overlay appearance and fix color contrast issues
+- [x] Make the expanded request form modal truly full-width (no max-width constraints)
+- [x] Add smooth transition animation when modal opens and closes
+- [x] Verify click-outside-to-close works properly
+- [x] Adjust hero CTA modal width to match Google map width
+- [x] Center hero CTA modal in the middle of the screen and widen it slightly
+- [x] Remove expandable hero CTA modal and revert to simple scroll-to-contact-form behavior
+- [x] Update website with all 7 Google reviews (added 2 new reviews since last update)
+- [x] Increase reviews carousel scroll speed
+- [x] Add click-and-drag functionality to reviews carousel
+- [x] Find and add all 12 Google reviews to the website (added Richard Rawlinson and Arlene Butler)
+- [x] Add favicon using company logo image for browser tabs and search results
+- [x] Fix Google Maps loading error by replacing with Leaflet map (no API key required, reliable)
+- [x] Create comprehensive README.md for project overview
+- [x] Create ARENA_AI_SETUP.md with step-by-step setup guide
+- [x] Create DEVELOPMENT_NOTES.md with technical documentation
+- [x] Create ARENA_AI_CHECKLIST.md for export verification
+- [x] Verify project builds successfully without errors
+- [x] Verify TypeScript compilation passes
+- [x] Optimize code for Arena AI handoff
+- [x] Replace hero video with drone shot video (pause at end, replay on reload)
+- [x] Optimize drone video for web (5.6 MB → 1.2 MB)
+- [x] Remove unused ComponentShowcase.tsx page
+- [x] Remove unused AIChatBox.tsx component
+- [x] Remove unused Map.tsx component (replaced by Leaflet)
+- [x] Remove unused LeafletMap.tsx and ManusDialog.tsx components
+- [x] Remove unused useMobile hook
+- [x] Remove 11 unused UI components (alert-dialog, button-group, chart, empty, field, form, input-group, item, kbd, navigation-menu, spinner)
+- [x] Fix useMobile references in DashboardLayout and sidebar
+- [x] Verify TypeScript compilation passes
+- [x] Test video playback and website functionality
+- [x] Rebuild reviews carousel with smooth continuous auto-scroll (never stops, only pauses on click)
+- [x] Make each review card clickable to open a modal showing the full review text
+- [x] Add click-and-drag support to reviews carousel with brief pause-then-resume on release
+- [x] Fix mobile hero section height and layout (full-height on mobile, 16:9 on desktop, stronger gradient overlay)
